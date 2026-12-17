@@ -1,0 +1,20 @@
+{
+  "name": "qwen_code_sdk",
+  "package": "qwen-code-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة qwen_code_sdk للغة APL",
+  "description": "مكتبة qwen_code_sdk للغة APL. كلمات عربية للغة APL تلف حزمة qwen_code_sdk.",
+  "entry": "qwen_code_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qwen-code-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qwen_code_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qwen_code_sdk"
+}
